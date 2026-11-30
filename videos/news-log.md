@@ -22,3 +22,4 @@
 2026-11-27: nothing (no new yojana-desk entry since 11 Nov; PIB 26-27 Nov: India Post ₹2,632 cr modernisation (no money for people), Budget 2027-28 pre-consultations, Constitution Day, NH projects WB; no money/deadline news with a tool page)
 2026-11-28: nothing (no new yojana-desk entry since 11 Nov; PIB 27-28 Nov: Navya 2.0 launch, Ambedkar medical aid ₹3.5 lakh (old scheme explainer, no tool page), IFFI, ITU 2030; no money/deadline news with a tool page)
 2026-11-29: nothing (no new yojana-desk entry since 11 Nov; PIB 28-29 Nov: IFFI awards, IITF closing, Navya 2.0, NDA/INA parades; no money/deadline news with a tool page)
+2026-11-30: nothing (no new yojana-desk entry since 11 Nov; PIB 29-30 Nov: Mann ki Baat 140, power ministers' conference, Bhupen Hazarika centenary, EPFO IITF medal; no money/deadline news with a tool page)
