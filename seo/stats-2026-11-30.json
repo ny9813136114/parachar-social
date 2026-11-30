@@ -1,0 +1,17 @@
+[
+ {
+  "name": "s0",
+  "method": "GET",
+  "path": "/v3/videos?part=snippet,statistics&id=C5C6B12iuEc,qHsqXNtxpvc,xXFMk60R7Zw,K5JI2a0fU5Q,_ZriliTvZ5w,B0PjbHV9aqg,EZR6C9Uq7Pw,vxX8IeZw9DM,agsWPQ3RI0Q,8JZYDjSzTAQ,d5PVl5cL1lc,rxbV0Fngqa0,Fiy-cuEvONY,OMorAssFIKE,CTwcfApiKDA,j48Sb5mde8c"
+ },
+ {
+  "name": "ch",
+  "method": "GET",
+  "path": "/v3/channels?part=statistics&mine=true"
+ },
+ {
+  "name": "ct",
+  "method": "GET",
+  "path": "/v3/commentThreads?part=snippet&allThreadsRelatedToChannelId=UCdqRVpQKsb5huTo6__pTpuA&maxResults=50"
+ }
+]
