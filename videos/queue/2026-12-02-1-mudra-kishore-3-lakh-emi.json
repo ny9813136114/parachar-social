@@ -1,0 +1,107 @@
+{
+  "id": "mudra-kishore-3-lakh-emi",
+  "template": "T1 kitna-milega",
+  "theme": "navy",
+  "trust": "स्रोत: PM मुद्रा योजना (mudra.org.in), कैबिनेट फ़ैसला CGFMU 11 नवंबर 2026 (pmindia.gov.in) · EMI 10% मानकर · जाँच: 30 नवंबर 2026 · यह अनुमान है",
+  "url": "https://parachar.com/mudra-loan-calculator/",
+  "search": "parachar kishore loan",
+  "question": "आपको किस काम के लिए कितना लोन चाहिए? रकम लिखिए 👇",
+  "campaign": "mudra",
+  "playlist": "मुद्रा लोन",
+  "title": "Mudra Kishore Loan ₹3 लाख: EMI ₹9,680 महीना, 3 साल | ई-रिक्शा, दुकान, बिना गारंटी 2026 #shorts",
+  "seoIntro": "Mudra Kishore loan 2026: ₹50,001 से ₹5 लाख, बिना गारंटी, ₹3 लाख पर 3 साल EMI करीब ₹9,680",
+  "description": "PM मुद्रा योजना की किशोर श्रेणी में ₹50,001 से ₹5 लाख तक का लोन बिना गारंटी मिलता है। 10% ब्याज मानें तो ₹3 लाख पर 3 साल में EMI करीब ₹9,680 और कुल ब्याज ₹48,486; 2 साल लें तो EMI ₹13,843, 4 साल लें तो ₹7,609 पर ब्याज ₹65,221। ब्याज दर बैंक तय करता है। 11 नवंबर 2026 को कैबिनेट ने मुद्रा लोन की गारंटी देने वाला फ़ंड (CGFMU) 31 मार्च 2031 तक बढ़ाया। अपनी रकम पर EMI देखें, फ्री:",
+  "about": "Mudra Kishore loan, mudra loan 3 lakh EMI और e rickshaw loan bina guarantee, आसान हिंदी में। EMI अनुमान है; ब्याज दर अपने बैंक से पूछें।",
+  "hashtags": [
+    "#MudraLoan",
+    "#Kishore",
+    "#BusinessLoan",
+    "#ERickshaw",
+    "#Dukaan"
+  ],
+  "tags": [
+    "mudra kishore loan",
+    "mudra loan 3 lakh emi",
+    "kishore loan emi",
+    "e rickshaw loan mudra",
+    "mudra loan bina guarantee",
+    "मुद्रा किशोर लोन",
+    "mudra loan 2026",
+    "small business loan 3 lakh"
+  ],
+  "broll": [
+    "indian e rickshaw driver",
+    "indian bank counter",
+    "indian small shop owner",
+    "indian rupee notes",
+    "indian street market"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 3.4,
+      "chip": "मुद्रा किशोर लोन",
+      "lines": [
+        "₹3 लाख का लोन",
+        "EMI *₹9,680* महीना"
+      ],
+      "sub": "बिना गारंटी, 3 साल 👇",
+      "say": "मुद्रा किशोर लोन, तीन लाख रुपये। तीन साल में EMI करीब छियानवे सौ अस्सी।"
+    },
+    {
+      "type": "split",
+      "dur": 5.2,
+      "heading": "3 साल में कुल चुकाना ₹3,48,486",
+      "segments": [
+        {
+          "label": "मूल रकम",
+          "value": 300000,
+          "color": "#14b8a6"
+        },
+        {
+          "label": "ब्याज (10%)",
+          "value": 48486,
+          "color": "#f59e0b"
+        }
+      ],
+      "callout": "किशोर: ₹50,001 से ₹5 लाख तक",
+      "say": "तीन साल में कुल साढ़े तीन लाख के करीब चुकाना है। इसमें ब्याज सिर्फ़ अड़तालीस हज़ार।"
+    },
+    {
+      "type": "count",
+      "dur": 4.4,
+      "chip": "4 साल लें तो",
+      "label": "ब्याज बढ़कर",
+      "value": 65221,
+      "note": "EMI ₹7,609 · 2 साल लें तो EMI ₹13,843",
+      "say": "चार साल लेंगे, तो EMI छिहत्तर सौ, पर ब्याज बढ़कर पैंसठ हज़ार।"
+    },
+    {
+      "type": "inputs",
+      "dur": 4.8,
+      "heading": "राजू, ई-रिक्शा, पटना",
+      "rows": [
+        [
+          "रोज़ की कमाई",
+          "₹900"
+        ],
+        [
+          "महीने की बचत",
+          "₹16,000"
+        ],
+        [
+          "EMI",
+          "₹9,680, 3 साल"
+        ]
+      ],
+      "say": "जैसे पटना के राजू, ई-रिक्शा चलाते हैं। महीने में सोलह हज़ार बचते हैं, तो छियानवे सौ की EMI आराम से निकलती है, और गाड़ी तीन साल में अपनी।"
+    },
+    {
+      "type": "cta",
+      "dur": 4.4,
+      "line": "आपकी रकम पर<br><em>कितनी EMI?</em>",
+      "tool": "मुद्रा लोन कैलकुलेटर",
+      "say": "अपनी रकम और साल डालकर EMI देखनी है, तो Google में parachar kishore loan लिखिए।"
+    }
+  ]
+}
