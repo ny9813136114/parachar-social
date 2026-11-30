@@ -64,5 +64,11 @@
   "look": "neon",
   "palette": "teal",
   "at": "2026-11-28"
+ },
+ {
+  "id": "botd-coaching-demo",
+  "look": "midnight",
+  "palette": "blue",
+  "at": "2026-11-30"
  }
 ]
