@@ -24,3 +24,4 @@
 2026-11-29: nothing (no new yojana-desk entry since 11 Nov; PIB 28-29 Nov: IFFI awards, IITF closing, Navya 2.0, NDA/INA parades; no money/deadline news with a tool page)
 2026-11-30: nothing (no new yojana-desk entry since 11 Nov; PIB 29-30 Nov: Mann ki Baat 140, power ministers' conference, Bhupen Hazarika centenary, EPFO IITF medal; no money/deadline news with a tool page)
 2026-12-01: nothing (no new yojana-desk entry since 11 Nov; PIB 30 Nov-1 Dec: Q2 GDP 7.9%, 'Samavesh' welfare portal hub (no ₹/deadline change), RAPP-8 criticality, govt accounts Oct, NHAI bid rules; no money/deadline news with a tool page)
+2026-12-02: nothing (no new yojana-desk entry since 11 Nov; PIB 1-2 Dec: Constitution 132nd amendment + delimitation bills, Census 2027 phase 2 field work, e-Anudaan NGO portal, Hornbill festival, stubble fires down 90%; no money/deadline news with a tool page)
