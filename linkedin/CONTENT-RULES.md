@@ -11,6 +11,7 @@ Every post must pass all 5, or it is not queued:
 
 Banned: build-in-public posts about our automation, generic motivation, fake reviews/logos, guaranteed results, any mention of parachar.com.
 ## Engagement update (owner "ha", 4 Dec 2026)
+- **Audience:** LinkedIn = real estate, clinic chains, CA/finance, coaching, B2B/MSME, D2C founders. Salons/shops only on Instagram.
 - **3 posts a week only:** Tue = tip post, Wed = problem-solving video (30-45 s, 4:5, subtitles on), Thu = tip post. Extra posts wait in linkedin/drafts/.
 - **No links in the post** (they cut reach). Make can't post comments, so `first_comment` is not posted at all.
 - **Ending order:** body → "WhatsApp me: +91 98131 36114" → **one question as the last line** → max 3 hashtags.

@@ -11,10 +11,10 @@ Company page ki post bahut kam logon tak pahunchti hai. Personal profile ki post
 
 ## 2. Comments ka jawab (pehle 1 ghanta sabse zaroori)
 - Post ke pehle 60 minute mein jo bhi comment kare, use reply karo. Is waqt reply karne se post aur logon tak jaati hai.
-- Koi keyword (CALLS, QUOTE, GOOGLE, REMIND) comment kare to use DM mein template bhejo. Screenshot mujhe bhej do, main template likh dunga.
+- Koi keyword (VISIT, REMIND, QUOTE, GOOGLE) comment kare to use DM mein template bhejo. Screenshot mujhe bhej do, main template likh dunga.
 
 ## 3. Roz 10 minute commenting
-- 5 log chuno: clinic owners, salon owners, CA, real estate, coaching wale (apne shahar ke ho to aur achha).
+- 5 log chuno: real estate developers/channel partners, clinic ya diagnostic chain owners, CA firms, coaching founders, MSME/D2C founders (apne shahar ke ho to aur achha).
 - Unki post pe **kaam ka comment** karo, 2-3 line: ek point jodo ya ek sawaal poocho. "Great post" mat likho.
 - Hafte mein 10-15 naye logon ko connection request bhejo, saath mein ek line: "Aapki [topic] wali post achhi lagi."
 
