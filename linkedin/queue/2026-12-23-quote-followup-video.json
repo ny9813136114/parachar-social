@@ -1,5 +1,5 @@
 {
-  "id": "quote-followup-video",
+  "id": "b2b-quote-followup-video",
   "media": {
     "type": "video",
     "title": "The quote that never gets a follow-up"
@@ -12,7 +12,7 @@
       {
         "type": "hook",
         "dur": 4.6,
-        "kicker": "Interiors, travel, events, solar",
+        "kicker": "Manufacturers, interiors, solar, B2B",
         "text": "You sent the quote. Then *silence*.",
         "say": "You spent an hour on a quote, you sent it, and then, silence."
       },
@@ -29,7 +29,7 @@
         "title": "3 follow-ups that *don't feel pushy*",
         "items": [
           "*Day 2*: answer a question they probably have",
-          "*Day 5*: offer a smaller first step (site visit, call)",
+          "*Day 5*: offer a smaller first step (sample, site visit)",
           "*Day 10*: \"Should I close this for now?\""
         ],
         "say": "Three follow-ups that do not feel pushy. Day two, answer a question they probably have. Day five, offer a smaller first step, like a site visit. Day ten, ask: should I close this for now?"
@@ -52,5 +52,5 @@
       }
     ]
   },
-  "text": "The most expensive message in a services business is the quote that never gets a follow-up.\n\nInteriors, travel, events, solar, renovation: someone asks for a price, you spend an hour on the quote, you send it, and then silence.\n\nMost owners don't follow up because it feels pushy. So the quote dies, even when the customer was simply busy.\n\nA follow-up that doesn't feel pushy:\n→ Day 2: answer a question they probably have (\"Most clients ask about the timeline. Here's ours.\")\n→ Day 5: offer a smaller first step (a site visit, a sample, a call)\n→ Day 10: one last message that makes it easy to say no: \"Should I close this for now?\"\n\nThat last line gets more replies than any discount, because it lets people be honest.\n\nThree messages. Write them once, and send them on schedule every time.\n\nWhatsApp me: +91 98131 36114\n\nHow many quotes did you send last month that got no reply?\n\n#sales #smallbusiness #followup"
+  "text": "Manufacturers, exporters, B2B suppliers: the most expensive document you send is the quote that never gets a follow-up.\n\nA buyer asks for a price. Your team spends a day on specs, costing and terms. The quote goes out. Then silence.\n\nMost teams don't follow up because it feels pushy, or because nobody owns it. So the RFQ dies, even when the buyer was simply busy or waiting on approval.\n\nA follow-up that doesn't feel pushy:\n→ Day 2: answer a question they probably have (lead time, MOQ, payment terms)\n→ Day 5: offer a smaller first step (a sample, a trial order, a plant visit)\n→ Day 10: one last message that makes it easy to say no: \"Should I close this for now?\"\n\nThat last line often gets more replies than a discount, because it lets the buyer be honest.\n\nThree messages. Write them once, put them in your CRM or a simple sheet, and send them on schedule every time.\n\nWhatsApp me: +91 98131 36114\n\nHow many quotes did your team send last month that never got a reply?\n\n#b2bsales #manufacturing #msme"
 }

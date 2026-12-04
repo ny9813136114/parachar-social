@@ -1,0 +1,80 @@
+{
+  "id": "real-estate-night-enquiry-video",
+  "media": {
+    "type": "video",
+    "title": "Real estate: the 10 pm enquiry nobody answers"
+  },
+  "reel": {
+    "id": "li-real-estate-night-enquiry",
+    "industry": "Real estate",
+    "voice": "en-IN-PrabhatNeural",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 4.6,
+        "kicker": "Developers & channel partners",
+        "text": "A buyer enquires at *10:15 pm*. Your team replies at *11 am*.",
+        "say": "A buyer enquires about your project at ten fifteen at night. Your team replies at eleven the next morning."
+      },
+      {
+        "type": "hook",
+        "dur": 4.6,
+        "kicker": "What happened overnight",
+        "text": "They already spoke to *2 other projects*.",
+        "say": "By then, they have already spoken to two other projects."
+      },
+      {
+        "type": "list",
+        "dur": 10,
+        "title": "The fix: *instant WhatsApp reply*",
+        "items": [
+          "*Within 1 minute*: brochure + price range",
+          "Ask *one question*: budget or BHK",
+          "Offer *3 site visit slots* for the weekend"
+        ],
+        "say": "The fix is an instant WhatsApp reply. Within one minute, send the brochure and price range. Ask one question, budget or BHK. And offer three site visit slots for the weekend."
+      },
+      {
+        "type": "chat",
+        "dur": 8,
+        "title": "What the buyer sees:",
+        "name": "Green Valley Homes",
+        "status": "WhatsApp Business",
+        "gap": 1.4,
+        "msgs": [
+          {
+            "from": "them",
+            "text": "Hi, interested in 3BHK. Price?",
+            "time": "10:15 pm"
+          },
+          {
+            "from": "us",
+            "text": "Thanks! 📄 Brochure + price list attached. Is your budget under ₹1.5 Cr or above?",
+            "time": "10:15 pm"
+          },
+          {
+            "from": "them",
+            "text": "Under 1.5",
+            "time": "10:18 pm"
+          },
+          {
+            "from": "us",
+            "text": "Perfect. Site visit slots: *Sat 11 am, Sat 4 pm, Sun 11 am*. Which works?",
+            "time": "10:18 pm"
+          }
+        ],
+        "say": "The buyer gets the brochure in one minute, and a site visit slot before they go to sleep."
+      },
+      {
+        "type": "cta",
+        "dur": 6.4,
+        "text": "Want this for *your project*?",
+        "keyword": "VISIT",
+        "pre": "Comment 👇",
+        "sub": "I'll send the reply flow",
+        "say": "Want this set up for your project? Comment visit, and I will send you the reply flow."
+      }
+    ]
+  },
+  "text": "A buyer enquires about your project at 10:15 pm. Your team replies at 11 am.\n\nBy then, they've spoken to two other projects. The one that replied first, with something useful, usually gets the site visit.\n\nNight is when buyers have time. It's also when nobody is at the sales desk.\n\nThe fix doesn't need a night shift:\n1. Every enquiry gets an instant WhatsApp reply with the brochure and price range\n2. It asks one question (budget or BHK), so the morning call starts warm\n3. It offers 3 site visit slots for the weekend\n\nYour ad already did the hard part. Don't lose the buyer in the 12 hours after.\n\nWhatsApp me: +91 98131 36114\n\nHow many of your enquiries come in after 8 pm?\n\n#realestate #leadgeneration #salesprocess"
+}
