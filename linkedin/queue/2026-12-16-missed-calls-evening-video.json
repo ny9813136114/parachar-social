@@ -1,0 +1,75 @@
+{
+  "id": "missed-calls-evening-video",
+  "media": {
+    "type": "video",
+    "title": "Missed calls after 7 pm: the 1-minute fix"
+  },
+  "reel": {
+    "id": "li-missed-calls-evening",
+    "industry": "Local business",
+    "voice": "en-IN-PrabhatNeural",
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 4.4,
+        "kicker": "Clinics, salons, coaching, services",
+        "text": "Your phone rings at *8:15 pm*. Nobody picks up.",
+        "say": "Your phone rings at eight fifteen at night. Nobody picks up."
+      },
+      {
+        "type": "hook",
+        "dur": 4.6,
+        "kicker": "What happens next",
+        "text": "The customer *calls the next number* on Google.",
+        "say": "That customer does not call back. They call the next number on Google."
+      },
+      {
+        "type": "list",
+        "dur": 9,
+        "title": "The fix: *one automatic WhatsApp*",
+        "items": [
+          "*Within 1 minute* of a missed call",
+          "\"We're closed. Tell us what you need, we'll call at *10 am*.\"",
+          "At 10 am: *one list*, oldest first"
+        ],
+        "say": "The fix is one automatic WhatsApp. Within a minute of a missed call, it says: we are closed, tell us what you need, and we will call you at ten. At ten, your team gets one list, oldest first."
+      },
+      {
+        "type": "chat",
+        "dur": 8,
+        "title": "What the caller sees:",
+        "name": "Glow Salon",
+        "status": "WhatsApp Business",
+        "gap": 1.4,
+        "msgs": [
+          {
+            "from": "us",
+            "text": "Sorry we missed your call 🙏 We're closed now. Tell us what you need and we'll call you at *10 am*.",
+            "time": "8:16 pm"
+          },
+          {
+            "from": "them",
+            "text": "Bridal makeup for 14 Feb, price?",
+            "time": "8:19 pm"
+          },
+          {
+            "from": "us",
+            "text": "Noted! Calling you at 10 am with options 👍",
+            "time": "8:19 pm"
+          }
+        ],
+        "say": "The caller gets a reply in one minute. Many of them type what they need. Now you have a written lead, not a lost one."
+      },
+      {
+        "type": "cta",
+        "dur": 6.4,
+        "text": "Want this set up for *your business*?",
+        "keyword": "CALLS",
+        "pre": "Comment 👇",
+        "sub": "I'll send the exact message",
+        "say": "Want this set up for your business? Comment calls, and I will send you the exact message."
+      }
+    ]
+  },
+  "text": "Look at your call log for one week. Count the missed calls after 7 pm.\n\nFor most local businesses, evening is when customers finally have time to call. It's also when the owner is closing up, driving home, or with family.\n\nThose calls don't come back. The customer just dials the next number on Google.\n\nThe fix takes an afternoon:\n2. Half the callers type their need. Now you have a written lead instead of a lost one.\n3. At 10 am the team gets one list: everyone who called after hours, oldest first.\n\nYou don't need a call centre. You need the first reply to be instant, even when nobody is there.\n\nWhatsApp me: +91 98131 36114\n\nHow many missed calls did you have last week?\n\n#leadgeneration #customerexperience #smallbusiness"
+}
