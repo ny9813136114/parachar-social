@@ -76,7 +76,10 @@ async function postOne(key, v, acc, done) {
   const url = `https://github.com/${repo}/releases/download/${v.release}/${key}.mp4`;
   const rec = done[key] || (done[key] = {});
   const text = caption(s);
-  for (const [net, fn, target] of [['instagram', instagram, acc.ig], ['facebook', facebook, acc.page]]) {
+  // Facebook OFF (owner 4 Dec 2026): only Instagram unless FB_COPY is explicitly "on".
+  const nets = [['instagram', instagram, acc.ig]];
+  if (process.env.FB_COPY === 'on') nets.push(['facebook', facebook, acc.page]);
+  for (const [net, fn, target] of nets) {
     if (rec[net]) continue;
     try { rec[net] = await fn(target, url, text); console.log(`${key}: ${net} posted (${rec[net]})`); }
     catch (e) { console.log(`::warning::${key}: ${net} failed: ${e.message}`); }

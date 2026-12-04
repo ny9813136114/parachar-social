@@ -1,10 +1,10 @@
 name: Instagram post
 
-# 08:47 IST: posts today's services reel or carousel from social/ig/queue/ to Instagram (+ a Facebook Page copy).
+# 08:47 IST: posts today's services reel or carousel from social/ig/queue/ to Instagram. Facebook copy OFF since 4 Dec 2026.
 # 13:17 IST: posts today's midday reel/carousel from social/ig/midday/ (owner 16 Nov: 3 posts a day).
 # 18:47 IST: posts today's image post from social/ig/images/ (PNG pre-rendered by card.js in social/ig/media/<id>/).
 # Reels are rendered here (voice + music), uploaded to a release so Meta can fetch them, then posted (see ig.js).
-# Pause any time: repo variable IG_AUTO_POST = off. Facebook copy off: repo variable FB_COPY = off.
+# Pause any time: repo variable IG_AUTO_POST = off. Facebook copy is OFF (owner 4 Dec 2026), fixed in env below.
 
 on:
   schedule:
@@ -49,7 +49,7 @@ jobs:
       META_TOKEN: ${{ secrets.META_TOKEN }}
       META_PAGE_ID: ${{ vars.META_PAGE_ID }}
       META_IG_ID: ${{ vars.META_IG_ID }}
-      FB_COPY: ${{ vars.FB_COPY }}
+      FB_COPY: "off"  # owner 4 Dec 2026: no videos/posts to Facebook; IG only
       DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       GH_TOKEN: ${{ github.token }}
