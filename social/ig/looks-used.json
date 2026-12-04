@@ -82,5 +82,11 @@
   "look": "block",
   "palette": "red",
   "at": "2026-12-02"
+ },
+ {
+  "id": "botd-interior-estimate",
+  "look": "footage",
+  "palette": "gold",
+  "at": "2026-12-04"
  }
 ]
