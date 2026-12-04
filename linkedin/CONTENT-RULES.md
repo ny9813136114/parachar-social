@@ -17,3 +17,6 @@ Banned: build-in-public posts about our automation, generic motivation, fake rev
 - **Ending order:** body → "WhatsApp me: +91 98131 36114" → **one question as the last line** → max 3 hashtags.
 - PDF carousels are not possible through Make (no document posts); use a single image or a video instead.
 - Owner posts from the personal profile and reshares from the page: linkedin/OWNER-GUIDE.md.
+
+## Owner preview rule (owner 4 Dec)
+"m khud post dekha krunga uske bad upload": every queued LinkedIn file carries `needs_owner` until the owner has seen its preview (text, image, video) and said ok. Only then remove `needs_owner` for that file. Video previews are rendered from `linkedin/preview-specs/` with the Look samples workflow (style services) before asking.
