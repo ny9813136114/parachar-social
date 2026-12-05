@@ -88,5 +88,11 @@
   "look": "footage",
   "palette": "gold",
   "at": "2026-12-04"
+ },
+ {
+  "id": "botd-school-admission",
+  "look": "notebook",
+  "palette": "blue",
+  "at": "2026-12-05"
  }
 ]
