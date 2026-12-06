@@ -1,0 +1,5 @@
+[
+ {"name": "D8gPwcg3nR0", "method": "PUT", "path": "/v3/videos?part=status",
+  "body": {"id": "D8gPwcg3nR0", "status": {"privacyStatus": "private", "publishAt": null, "embeddable": true, "license": "youtube", "publicStatsViewable": true, "selfDeclaredMadeForKids": false}}},
+ {"name": "check", "method": "GET", "path": "/v3/videos?part=status&id=D8gPwcg3nR0"}
+]
