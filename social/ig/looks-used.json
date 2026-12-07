@@ -94,5 +94,11 @@
   "look": "notebook",
   "palette": "blue",
   "at": "2026-12-05"
+ },
+ {
+  "id": "botd-car-service-status",
+  "look": "neon",
+  "palette": "pink",
+  "at": "2026-12-07"
  }
 ]
