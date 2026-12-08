@@ -100,5 +100,11 @@
   "look": "neon",
   "palette": "pink",
   "at": "2026-12-07"
+ },
+ {
+  "id": "botd-boutique-alteration",
+  "look": "midnight",
+  "palette": "orange",
+  "at": "2026-12-08"
  }
 ]
