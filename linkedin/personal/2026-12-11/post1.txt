@@ -1,0 +1,24 @@
+Lead Leak Fix #02
+
+A clinic in Gurgaon runs Google Ads. Bookings are "okay". Nobody opens the Search terms report.
+
+If they did, they'd see the ad showing up for:
+"dentist job vacancy gurgaon"
+"clove oil for tooth pain"
+"braces before after images"
+"dentist delhi rohini"
+
+Every one of those clicks is paid for. None of them will ever book.
+
+So I wrote a prompt for it. Download your Search terms report, upload it to Claude or ChatGPT, paste the prompt, and you get:
+
+- Every search tagged: good, job seeker, student, free, home remedy, info only, wrong city
+- How much each group cost you
+- A ready-to-paste negative keyword list
+- 3 changes for next week
+
+I tested it on a made-up 30-day report for a dental clinic. ₹9,023 of ₹27,529 went to searches that can't book. That's 33%.
+
+One thing I learnt while testing: a simple word filter marked "dental clinic near golf course road" as a course search. It's a place. That's why the prompt reads the whole phrase, not single words.
+
+Comment "AUDIT" and I'll send you the prompt. Free.
