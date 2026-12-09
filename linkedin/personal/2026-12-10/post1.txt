@@ -1,0 +1,21 @@
+Lead Leak Fix #01
+
+Monday morning. The sales team opens the Meta lead sheet and starts calling from the top.
+
+By lunch they've dialled numbers that don't exist, spoken to people who filled the form "just to check", and called the same person twice.
+
+Nobody asks the real question:
+Which ad set sent all this junk?
+
+So I wrote a prompt for it. Upload your lead sheet to Claude or ChatGPT, paste the prompt, and you get:
+
+- Every lead scored on budget and timeline
+- Call now / call later / skip
+- Junk % for every ad set
+- What to change in the lead form
+
+I tested it on a sample sheet of 49 made-up leads. One ad set came out at 56% junk. That's the one I'd fix first, not the one I'd scale.
+
+I never judge an ad set on cost per lead alone. You shouldn't either.
+
+Comment "LEADS" and I'll send you the prompt. Free.
