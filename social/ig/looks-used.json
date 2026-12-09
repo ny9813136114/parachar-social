@@ -106,5 +106,11 @@
   "look": "midnight",
   "palette": "orange",
   "at": "2026-12-08"
+ },
+ {
+  "id": "botd-travel-three-options",
+  "look": "phone",
+  "palette": "violet",
+  "at": "2026-12-09"
  }
 ]
