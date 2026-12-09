@@ -493,14 +493,21 @@
     "videoId": "sXu0fIOVuRQ",
     "publishAt": "2026-12-04T03:30:00.000Z",
     "comment": "आपका सालाना टर्नओवर कितना है? लिखिए, लेट फ़ीस बताएँगे 👇\n\nफ्री कैलकुलेटर: https://parachar.com/gst-late-fee-calculator-hindi/",
-    "commented": false,
+    "commented": true,
     "release": "yt-2026-12-04-147-1"
   },
   "ppf-5-tarikh-se-pehle": {
     "videoId": "Rfzlt03bFQQ",
     "publishAt": "2026-12-04T14:00:00.000Z",
     "comment": "आप PPF में साल में कितना डालते हैं? रकम लिखिए 👇\n\nफ्री कैलकुलेटर: https://parachar.com/ppf-calculator/",
-    "commented": false,
+    "commented": true,
     "release": "yt-2026-12-04-147-1"
+  },
+  "retirement-monthly-income-2026": {
+    "videoId": "D8gPwcg3nR0",
+    "publishAt": "2026-12-06T05:30:00.000Z",
+    "comment": "रिटायरमेंट के बाद आपको हर महीने कितना चाहिए? रकम लिखिए 👇\n\nफ्री कैलकुलेटर: https://parachar.com/scss-calculator/",
+    "commented": false,
+    "release": "long-2026-12-06-90-1"
   }
 }

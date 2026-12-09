@@ -88,5 +88,29 @@
   "look": "footage",
   "palette": "gold",
   "at": "2026-12-04"
+ },
+ {
+  "id": "botd-school-admission",
+  "look": "notebook",
+  "palette": "blue",
+  "at": "2026-12-05"
+ },
+ {
+  "id": "botd-car-service-status",
+  "look": "neon",
+  "palette": "pink",
+  "at": "2026-12-07"
+ },
+ {
+  "id": "botd-boutique-alteration",
+  "look": "midnight",
+  "palette": "orange",
+  "at": "2026-12-08"
+ },
+ {
+  "id": "botd-travel-three-options",
+  "look": "phone",
+  "palette": "violet",
+  "at": "2026-12-09"
  }
 ]
