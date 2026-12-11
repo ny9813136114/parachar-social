@@ -112,5 +112,11 @@
   "look": "phone",
   "palette": "violet",
   "at": "2026-12-09"
+ },
+ {
+  "id": "botd-pharmacy-whatsapp-order",
+  "look": "block",
+  "palette": "orange",
+  "at": "2026-12-11"
  }
 ]
