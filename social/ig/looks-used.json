@@ -118,5 +118,11 @@
   "look": "block",
   "palette": "orange",
   "at": "2026-12-11"
+ },
+ {
+  "id": "botd-diagnostic-lab-report",
+  "look": "footage",
+  "palette": "pink",
+  "at": "2026-12-12"
  }
 ]
