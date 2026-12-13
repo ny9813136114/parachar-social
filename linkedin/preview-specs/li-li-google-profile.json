@@ -1,0 +1,45 @@
+{
+  "style": "services",
+  "format": "li",
+  "id": "li-google-profile",
+  "industry": "Local business",
+  "voice": "en-IN-PrabhatNeural",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 4.6,
+      "kicker": "Clinics, CA firms, real estate offices",
+      "text": "Many customers *never open* your website.",
+      "say": "Many of your customers never open your website."
+    },
+    {
+      "type": "hook",
+      "dur": 5,
+      "kicker": "What they actually do",
+      "text": "Search. Map. *2 reviews*. Hours. *Call*.",
+      "say": "They search, look at the map, read two reviews, check the hours, and call."
+    },
+    {
+      "type": "list",
+      "dur": 11,
+      "title": "So your *Google profile* must show:",
+      "items": [
+        "The *right primary category*",
+        "Hours, *including holidays*",
+        "*Real photos*, updated monthly",
+        "Reviews, *with your replies*",
+        "*One tap* to call or WhatsApp"
+      ],
+      "say": "So your Google profile must show five things. The right category. Your hours, including holidays. Real photos. Reviews, with your replies. And one tap to call or WhatsApp."
+    },
+    {
+      "type": "cta",
+      "dur": 6.4,
+      "text": "Want a free *profile check*?",
+      "keyword": "GOOGLE",
+      "pre": "Comment 👇",
+      "sub": "I'll check yours and send 3 fixes",
+      "say": "Want a free check of your profile? Comment Google, and I will send you three fixes."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "style": "services",
+  "format": "li",
+  "id": "li-quote-followup",
+  "industry": "Local business",
+  "voice": "en-IN-NeerjaNeural",
+  "scenes": [
+    {
+      "type": "hook",
+      "dur": 4.6,
+      "kicker": "Manufacturers, interiors, solar, B2B",
+      "text": "You sent the quote. Then *silence*.",
+      "say": "You spent an hour on a quote, you sent it, and then, silence."
+    },
+    {
+      "type": "hook",
+      "dur": 4.6,
+      "kicker": "Why it dies",
+      "text": "Following up *feels pushy*. So nobody does.",
+      "say": "Most owners never follow up, because it feels pushy. So the quote dies."
+    },
+    {
+      "type": "list",
+      "dur": 10.5,
+      "title": "3 follow-ups that *don't feel pushy*",
+      "items": [
+        "*Day 2*: answer a question they probably have",
+        "*Day 5*: offer a smaller first step (sample, site visit)",
+        "*Day 10*: \"Should I close this for now?\""
+      ],
+      "say": "Three follow-ups that do not feel pushy. Day two, answer a question they probably have. Day five, offer a smaller first step, like a site visit. Day ten, ask: should I close this for now?"
+    },
+    {
+      "type": "hook",
+      "dur": 5,
+      "kicker": "Why the last one works",
+      "text": "It makes it *easy to say no*. So people *reply*.",
+      "say": "That last line often gets more replies than a discount, because it makes it easy to be honest."
+    },
+    {
+      "type": "cta",
+      "dur": 6.4,
+      "text": "Want the *3 messages* written for you?",
+      "keyword": "QUOTE",
+      "pre": "Comment 👇",
+      "sub": "I'll send the templates",
+      "say": "Want these three messages for your business? Comment quote, and I will send the templates."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+Lead Leak Fix #03
+
+10:30 AM. A parent asks about JEE batch fees on WhatsApp. Reply in 4 minutes. Great.
+
+9:15 PM. Another parent asks the same thing. Reply at 10:40 AM the next day. By then they've spoken to two other institutes.
+
+Most teams are fast during office hours. Nobody checks what happens after 8 PM.
+
+So I wrote a prompt for it. Export your WhatsApp chats, upload them to Claude or ChatGPT, paste the prompt, and you get:
+
+- First-reply time for every enquiry
+- Office hours vs after hours, side by side
+- Everyone who never got a reply, with a message to send today
+- An away message and 3 quick replies written for your business
+
+I tested it on a made-up one-week chat export for a coaching centre. 20 enquiries. Office-hours replies: 6 minutes (median). After 8 PM: 13 hours 6 minutes. 2 people never got a reply at all.
+
+The fix isn't hiring a night shift. It's an away message that actually answers the question.
+
+Comment "WHATSAPP" and I'll send you the prompt. Free.

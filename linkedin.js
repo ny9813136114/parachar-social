@@ -141,8 +141,9 @@ async function post(date) {
 // Post through Make. The scenario replies with {"id": "<post urn>"} once LinkedIn accepted the post.
 async function postViaMake(f, spec) {
   if (!ORG_URN) throw new Error('LI_ORG not set: company page not configured, nothing posted');
-  // No first comment through Make, so its line (usually the parachar.in link) goes at the end of the post.
-  const body = spec.first_comment ? `${spec.text.trim()}\n\n${spec.first_comment.trim()}` : spec.text.trim();
+  // Make can't add a first comment, and links in the post body cut LinkedIn reach (owner 4 Dec), so first_comment is not posted.
+  if (spec.first_comment) console.log(`::notice::${f}: first_comment not posted (no comments through Make): ${spec.first_comment.slice(0, 80)}`);
+  const body = spec.text.trim();
   const msg = { text: esc(body), media_type: 'none', media_url: '', title: (spec.media && spec.media.title) || spec.id };
   if (spec.reel) { // the workflow published the rendered video as release li-<reel.id>
     msg.media_type = 'video'; msg.media_url = `https://github.com/${REPO}/releases/download/li-${spec.reel.id}/${spec.reel.id}.mp4`;
