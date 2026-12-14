@@ -124,5 +124,11 @@
   "look": "footage",
   "palette": "pink",
   "at": "2026-12-12"
+ },
+ {
+  "id": "google-yourself-test",
+  "look": "notebook",
+  "palette": "orange",
+  "at": "2026-12-14"
  }
 ]
