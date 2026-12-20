@@ -148,5 +148,11 @@
   "look": "phone",
   "palette": "red",
   "at": "2026-12-19"
+ },
+ {
+  "id": "complaint-reply",
+  "look": "block",
+  "palette": "pink",
+  "at": "2026-12-20"
  }
 ]
