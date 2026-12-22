@@ -154,5 +154,11 @@
   "look": "block",
   "palette": "pink",
   "at": "2026-12-20"
+ },
+ {
+  "id": "form-vs-whatsapp",
+  "look": "footage",
+  "palette": "red",
+  "at": "2026-12-22"
  }
 ]
