@@ -160,5 +160,11 @@
   "look": "footage",
   "palette": "red",
   "at": "2026-12-22"
+ },
+ {
+  "id": "ai-check-2bhk-noida",
+  "look": "notebook",
+  "palette": "pink",
+  "at": "2026-12-23"
  }
 ]
