@@ -166,5 +166,11 @@
   "look": "notebook",
   "palette": "pink",
   "at": "2026-12-23"
+ },
+ {
+  "id": "botd-ca-documents",
+  "look": "neon",
+  "palette": "green",
+  "at": "2026-12-24"
  }
 ]
