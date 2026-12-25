@@ -172,5 +172,11 @@
   "look": "neon",
   "palette": "green",
   "at": "2026-12-24"
+ },
+ {
+  "id": "botd-physio-package",
+  "look": "midnight",
+  "palette": "red",
+  "at": "2026-12-25"
  }
 ]
